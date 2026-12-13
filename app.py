@@ -36,37 +36,37 @@ ECZANE_FILE_NAME = "denizli_eczaneler.xlsx"
 # ============================================================
 
 GROUPS: dict[str, list[str]] = {
-    "A1": ["ALBAYRAK", "CEREN FİLİZER", "CANSUYU", "IRMAK", "OZAN","MENEKŞE","KARNAK", "ÖZGÜ"],
-    "A2": ["CEYDA POLAT", "AYNUR GÜLER", "YENİLMEZ", "KUNDAKÇI", "ERMAN", "DERYAM", "BÜKE", "KAYDIHAN", "GENCER"],
-    "A3": ["CADDE SAĞLIK", "İZMİRLİ", "GÜNEŞ", "TÜFEKÇİOĞLU", "ÖZGÜN KIYAT", "ALTINOVA", "BAŞÇAVUŞ", "SAHRA"],
+    "A1": ["CEREN FİLİZER", "CANSUYU", "IRMAK", "OZAN", "MENEKŞE", "KARNAK", "ARDIÇ", "GENCER", "YENİŞAFAK"],
+    "A2": ["CEYDA POLAT", "AYNUR GÜLER", "YENİLMEZ", "KUNDAKÇI", "ERMAN", "DERYAM", "BÜKE", "KAYDIHAN", "CADDE", "GÜNGÖR"],
+    "A3": ["CADDE SAĞLIK", "İZMİRLİ", "GÜNEŞ", "TÜFEKÇİOĞLU", "ÖZGÜN KIYAT", "ALTINOVA", "BAŞÇAVUŞ", "SAHRA", "ÖZGÜ"],
 
-    "B1": ["ÇİFTÇİ", "ÖZSOY", "DEMİR", "BERGAMA", "SEMİH", "UĞUR", "SEÇİL", "FLORYA", "ÇAKMAK"],
-    "B2": ["KAPLAN", "NÜKHET", "HACETTEPE", "ADALET", "ÖZGEN", "EMİR", "ADA", "HAZAR"],
-    "B3": ["PAMUKKALE AKTÜRK", "EKİZ", "NİLGÜN", "PAPATYA", "CANSU", "GÜLRİZ", "TURAN", "KÖKNAR"],
+    "B1": ["ÇİFTÇİ", "ÖZSOY", "DEMİR", "BERGAMA", "SEMİH", "UĞUR", "SEÇİL", "FLORYA", "HİLAL", "IHLAMUR"],
+    "B2": ["KAPLAN", "NÜKHET", "HACETTEPE", "ADALET", "ÖZGEN", "EMİR", "ADA", "ALBAYRAK", "HAZAR"],
+    "B3": ["PAMUKKALE AKTÜRK", "EKİZ", "NİLGÜN", "PAPATYA", "CANSU", "GÜLRİZ", "TURAN", "KÖKNAR", "ÇAKMAK"],
 
-    "C1": ["ÜMİT", "ERTUĞRUL", "CEMRE", "KİRAZ", "UMAY", "SENA KELLECİ", "NUR BAŞÇAVUŞ", "AKTÜRK"],
+    "C1": ["ÜMİT", "ERTUĞRUL", "KİRAZ", "UMAY", "NUR BAŞÇAVUŞ", "İLKAY", "NİSAN", "YEŞİLKÖY", "DEDA"],
     "C2": ["DENİZİM", "UZMAN", "29_EKİM", "TURUNÇ", "GÜLERYÜZ", "AYFER CEYLAN", "ASLI", "HASİBE KARTOĞLAN"],
-    "C3": ["MERKEZEFENDİ", "İLKE", "GÖZDE GÜNDÜZ", "SEDA BAŞDİL", "MEHMET KAYA", "IŞIMLIK", "SİNEM", "ÖZGÜR"],
+    "C3": ["İLKE", "GÖZDE GÜNDÜZ", "SEDA BAŞDİL", "MEHMET KAYA", "CEMRE", "AKTÜRK", "SENA KELLECİ", "MAYIS"],
 
     "D1": ["BAYRAMOĞLU", "LİMONCU", "ÖZDERMAN", "ÇAKMAKLIOĞLU", "IŞIL", "ADALI", "EGE", "BAYRAMYERİ"],
-    "D2": ["DEMİRAY", "GÜNGÖR", "EFE", "ERDEM", "CANAN", "BURCU", "GÖKSU", "GÜLEÇ"],
-    "D3": ["TURKUAZ", "YEŞİLYURT", "ERCAN", "BÜYÜK", "DUYGU", "SAĞLIK", "DENİZLİ"],
+    "D2": ["DEMİRAY", "EFE", "BURCU", "GÜLEÇ", "DENİZLİ", "IŞIMLIK", "SİNEM", "ÖZGÜR"],
+    "D3": ["TURKUAZ", "YEŞİLYURT", "ERCAN", "BÜYÜK", "DUYGU", "SAĞLIK", "MERKEZEFENDİ", "ERDEM", "CANAN"],
 
     "E1": ["ARCA", "GÜLAY", "MORALIOĞLU", "LOKMAN", "ŞULE", "BERTAN", "DAĞDEVİREN", "ŞİFA"],
-    "E2": ["OCAK", "TEMMUZ", "SEVİL", "ÇOMUT", "ESİN", "SERGEN", "EZO"],
-    "E3": ["AYGÖREN", "KIVILCIM", "AYKUT", "İNCEOĞLU", "GÖKHAN", "ELİF", "NEŞE"],
+    "E2": ["OCAK", "TEMMUZ", "SEVİL", "ÇOMUT", "ESİN", "SERGEN", "EZO", "AYGÖREN"],
+    "E3": ["KIVILCIM", "AYKUT", "İNCEOĞLU", "GÖKHAN", "ELİF", "NEŞE", "SEÇKİN", "SÜLEYMAN TORT"],
 
     "F1": ["KOÇAK", "BÜŞRA BOYACI", "SEMT", "GAMZE", "MAVİ", "DEMİRTAŞ", "BAŞDİL", "MİRA"],
-    "F2": ["ZEYNEP", "ÇALLIOĞLU", "DELİKTAŞ", "BAKLAN", "AYŞEN", "DOKUZKAVAKLAR", "DİLEK", "NEVA",],
+    "F2": ["ZEYNEP", "ÇALLIOĞLU", "DELİKTAŞ", "BAKLAN", "AYŞEN", "DOKUZKAVAKLAR", "DİLEK", "NEVA", "EMEL"],
     "F3": ["PELİTLİBAĞ", "MERKEZ", "ÇETİNKAYA", "DOĞAL", "ANIL", "BİLGEHAN", "CEYHAN", "ANAFARTALAR"],
 
-    "G1": ["FATIMA ŞENTÜRK", "GÜRKAN", "DİŞÇİOĞLU", "DİNÇ", "NEFES", "BAHAR", "MİMAR SİNAN", "ASLAN"],
-    "G2": ["CANSU ERKİLET", "NAZAN", "TOLGAY", "EMEK", "TUGAY", "PARK BOTANİK", "EZGİ"],
-    "G3": ["ÖZCEL", "KÖSELER", "AYLİN", "MERVE", "ÖZNUR", "SAĞLIK Pamukkale","SEVİM", "AKKAYA"],
+    "G1": ["FATIMA ŞENTÜRK", "GÜRKAN", "DİŞÇİOĞLU", "DİNÇ", "NEFES", "MİMAR SİNAN", "ASLAN", "DEĞİRMENÖNÜ", "ALEYNA AKŞİT"],
+    "G2": ["CANSU ERKİLET", "NAZAN", "TOLGAY", "EMEK", "TUGAY", "PARK BOTANİK", "EZGİ", "BAHAR"],
+    "G3": ["ÖZCEL", "KÖSELER", "AYLİN", "MERVE", "ÖZNUR", "SAĞLIK Pamukkale", "SEVİM", "AKKAYA"],
 
-    "H1": ["ZEYNEP SULTAN", "GÖKKUŞAĞI", "ELİF PAMUKÇU", "FORUM ÇAMLIK", "CEYLAN", "ŞİRİN", "ELİF'İN"],
-    "H2": ["ELVAN", "KABAYUKA", "ALPLER", "BİLGE", "YEŞİLYUVA", "AYDIN", "ERSAN", "EVREN", "ÇETİN"],
-    "H3": ["KINIKLI", "MUTLU GÜNLER", "ÇAMLICA", "OKYANUS", "SARAÇOĞLU", "ÇAMLIK", "GÖRKEM"],
+    "H1": ["ZEYNEP SULTAN", "GÖKKUŞAĞI", "ELİF PAMUKÇU", "FORUM ÇAMLIK", "CEYLAN", "ŞİRİN", "ELİF'İN", "ELVAN", "KABAYUKA"],
+    "H2": ["ALPLER", "BİLGE", "YEŞİLYUVA", "AYDIN", "ERSAN", "EVREN", "ÇETİN", "GÖKSU"],
+    "H3": ["KINIKLI", "MUTLU GÜNLER", "ÇAMLICA", "OKYANUS", "SARAÇOĞLU", "ÇAMLIK", "GÖRKEM", "DEVA"],
 
     "K1": ["MERVE YAMUÇ", "GÖKÇE", "ALSANCAK", "DEMİRCİOĞLU GÜL", "CANDAN", "KIZILTAŞ", "SAYGIN", "DEMİROĞLU"],
     "K2": ["SU", "TUBA", "DEVECİ", "DERMAN", "EZGİ KIRDI", "ZEYTİNKÖY SEMA", "GÜRSOY", "İNANÖZ"],
