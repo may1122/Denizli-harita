@@ -49,8 +49,8 @@ GROUPS: dict[str, list[str]] = {
     "C3": ["İLKE", "GÖZDE GÜNDÜZ", "SEDA BAŞDİL", "MEHMET KAYA", "CEMRE", "AKTÜRK", "SENA KELLECİ", "MAYIS"],
 
     "D1": ["BAYRAMOĞLU", "LİMONCU", "ÖZDERMAN", "ÇAKMAKLIOĞLU", "IŞIL", "ADALI", "EGE", "BAYRAMYERİ"],
-    "D2": ["DEMİRAY", "EFE", "BURCU", "GÜLEÇ", "DENİZLİ", "IŞIMLIK", "SİNEM", "ÖZGÜR"],
-    "D3": ["TURKUAZ", "YEŞİLYURT", "ERCAN", "BÜYÜK", "DUYGU", "SAĞLIK", "MERKEZEFENDİ", "ERDEM", "CANAN"],
+    "D2": ["DEMİRAY", "EFE", "BURCU",  "SAĞLIK", "IŞIMLIK", "MERKEZEFENDİ", "SİNEM", "ÖZGÜR"],
+    "D3": ["TURKUAZ", "YEŞİLYURT", "ERCAN", "BÜYÜK", "DUYGU", "DENİZLİ", "ERDEM", "CANAN"],
 
     "E1": ["ARCA", "GÜLAY", "MORALIOĞLU", "LOKMAN", "ŞULE", "BERTAN", "DAĞDEVİREN", "ŞİFA"],
     "E2": ["OCAK", "TEMMUZ", "SEVİL", "ÇOMUT", "ESİN", "SERGEN", "EZO", "AYGÖREN"],
@@ -60,7 +60,7 @@ GROUPS: dict[str, list[str]] = {
     "F2": ["ZEYNEP", "ÇALLIOĞLU", "DELİKTAŞ", "BAKLAN", "AYŞEN", "DOKUZKAVAKLAR", "DİLEK", "NEVA", "EMEL"],
     "F3": ["PELİTLİBAĞ", "MERKEZ", "ÇETİNKAYA", "DOĞAL", "ANIL", "BİLGEHAN", "CEYHAN", "ANAFARTALAR"],
 
-    "G1": ["FATIMA ŞENTÜRK", "GÜRKAN", "DİŞÇİOĞLU", "DİNÇ", "NEFES", "MİMAR SİNAN", "ASLAN", "DEĞİRMENÖNÜ", "ALEYNA AKŞİT"],
+    "G1": ["FATIMA ŞENTÜRK", "GÜRKAN", "DİŞÇİOĞLU", "DİNÇ", "NEFES", "MİMAR SİNAN", "ASLAN", "DEĞİRMENÖNÜ", "GÜLEÇ", "ALEYNA AKŞİT"],
     "G2": ["CANSU ERKİLET", "NAZAN", "TOLGAY", "EMEK", "TUGAY", "PARK BOTANİK", "EZGİ", "BAHAR"],
     "G3": ["ÖZCEL", "KÖSELER", "AYLİN", "MERVE", "ÖZNUR", "SAĞLIK Pamukkale", "SEVİM", "AKKAYA"],
 
