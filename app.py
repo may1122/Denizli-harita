@@ -40,12 +40,12 @@ GROUPS: dict[str, list[str]] = {
     "A2": ["CEYDA POLAT", "AYNUR GÜLER", "YENİLMEZ", "KUNDAKÇI", "ERMAN", "DERYAM", "BÜKE", "KAYDIHAN", "CADDE", "GÜNGÖR"],
     "A3": ["CADDE SAĞLIK", "İZMİRLİ", "GÜNEŞ", "TÜFEKÇİOĞLU", "ÖZGÜN KIYAT", "ALTINOVA", "BAŞÇAVUŞ", "SAHRA", "ÖZGÜ"],
 
-    "B1": ["ÇİFTÇİ", "ÖZSOY", "DEMİR", "BERGAMA", "SEMİH", "UĞUR", "SEÇİL", "FLORYA", "HİLAL", "IHLAMUR"],
-    "B2": ["KAPLAN", "NÜKHET", "HACETTEPE", "ADALET", "ÖZGEN", "EMİR", "ADA", "ALBAYRAK", "HAZAR"],
+    "B1": ["ÇİFTÇİ", "ÖZSOY", "DEMİR", "BERGAMA", "SEMİH", "UĞUR", "ALBAYRAK", "FLORYA", "HİLAL"],
+    "B2": ["KAPLAN", "NÜKHET", "HACETTEPE", "ADALET", "ÖZGEN", "EMİR", "SEÇİL", "HAZAR", "IHLAMUR"],
     "B3": ["PAMUKKALE AKTÜRK", "EKİZ", "NİLGÜN", "PAPATYA", "CANSU", "GÜLRİZ", "TURAN", "KÖKNAR", "ÇAKMAK"],
 
     "C1": ["ÜMİT", "ERTUĞRUL", "KİRAZ", "UMAY", "NUR BAŞÇAVUŞ", "İLKAY", "NİSAN", "CEMRE", "ASLI"],
-    "C2": ["DENİZİM", "UZMAN", "29_EKİM", "TURUNÇ", "GÜLERYÜZ", "AYFER CEYLAN", "MAYIS", "HASİBE KARTOĞLAN"],
+    "C2": ["DENİZİM", "UZMAN", "29_EKİM", "TURUNÇ", "GÜLERYÜZ", "AYFER CEYLAN", "MAYIS", "HASİBE KARTOĞLAN", "ADA"],
     "C3": ["İLKE", "GÖZDE GÜNDÜZ", "SEDA BAŞDİL", "MEHMET KAYA", "AKTÜRK", "SENA KELLECİ", "YEŞİLKÖY", "DEDA" ,],
 
     "D1": ["BAYRAMOĞLU", "LİMONCU", "ÖZDERMAN", "ÇAKMAKLIOĞLU", "IŞIL", "ADALI", "EGE", "BAYRAMYERİ"],
