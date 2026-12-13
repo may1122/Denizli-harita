@@ -60,12 +60,12 @@ GROUPS: dict[str, list[str]] = {
     "F2": ["ZEYNEP", "ÇALLIOĞLU", "DELİKTAŞ", "BAKLAN", "AYŞEN", "DOKUZKAVAKLAR", "DİLEK", "NEVA", "EMEL"],
     "F3": ["PELİTLİBAĞ", "MERKEZ", "ÇETİNKAYA", "DOĞAL", "ANIL", "BİLGEHAN", "CEYHAN", "ANAFARTALAR"],
 
-    "G1": ["FATIMA ŞENTÜRK", "GÜRKAN", "DİŞÇİOĞLU", "DİNÇ", "NEFES", "MİMAR SİNAN", "ASLAN", "DEĞİRMENÖNÜ", "GÜLEÇ", "ALEYNA AKŞİT"],
-    "G2": ["CANSU ERKİLET", "NAZAN", "TOLGAY", "EMEK", "TUGAY", "PARK BOTANİK", "EZGİ", "BAHAR"],
+    "G1": ["FATIMA ŞENTÜRK", "GÜRKAN", "DİŞÇİOĞLU", "NEFES", "ASLAN", "DEĞİRMENÖNÜ", "GÜLEÇ", "ALEYNA AKŞİT"],
+    "G2": ["CANSU ERKİLET", "NAZAN", "TOLGAY", "EMEK", "EZGİ", "DİNÇ", "MİMAR SİNAN", "EVREN", "BAHAR"],
     "G3": ["ÖZCEL", "KÖSELER", "AYLİN", "MERVE", "ÖZNUR", "SAĞLIK Pamukkale", "SEVİM", "AKKAYA"],
 
     "H1": ["ZEYNEP SULTAN", "GÖKKUŞAĞI", "ELİF PAMUKÇU", "FORUM ÇAMLIK", "CEYLAN", "ŞİRİN", "ELİF'İN", "ELVAN", "KABAYUKA"],
-    "H2": ["ALPLER", "BİLGE", "YEŞİLYUVA", "AYDIN", "ERSAN", "EVREN", "ÇETİN", "GÖKSU"],
+    "H2": ["ALPLER", "BİLGE", "YEŞİLYUVA", "AYDIN", "ERSAN", "ÇETİN", "TUGAY", "PARK BOTANİK", "GÖKSU"],
     "H3": ["KINIKLI", "MUTLU GÜNLER", "ÇAMLICA", "OKYANUS", "SARAÇOĞLU", "ÇAMLIK", "GÖRKEM", "DEVA"],
 
     "K1": ["MERVE YAMUÇ", "GÖKÇE", "ALSANCAK", "DEMİRCİOĞLU GÜL", "CANDAN", "KIZILTAŞ", "SAYGIN", "DEMİROĞLU"],
