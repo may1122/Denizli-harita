@@ -44,9 +44,9 @@ GROUPS: dict[str, list[str]] = {
     "B2": ["KAPLAN", "NÜKHET", "HACETTEPE", "ADALET", "ÖZGEN", "EMİR", "ADA", "ALBAYRAK", "HAZAR"],
     "B3": ["PAMUKKALE AKTÜRK", "EKİZ", "NİLGÜN", "PAPATYA", "CANSU", "GÜLRİZ", "TURAN", "KÖKNAR", "ÇAKMAK"],
 
-    "C1": ["ÜMİT", "ERTUĞRUL", "KİRAZ", "UMAY", "NUR BAŞÇAVUŞ", "İLKAY", "NİSAN", "YEŞİLKÖY", "DEDA"],
+    "C1": ["ÜMİT", "ERTUĞRUL", "KİRAZ", "UMAY", "NUR BAŞÇAVUŞ", "İLKAY", "NİSAN", "CEMRE", "MAYIS"],
     "C2": ["DENİZİM", "UZMAN", "29_EKİM", "TURUNÇ", "GÜLERYÜZ", "AYFER CEYLAN", "ASLI", "HASİBE KARTOĞLAN"],
-    "C3": ["İLKE", "GÖZDE GÜNDÜZ", "SEDA BAŞDİL", "MEHMET KAYA", "CEMRE", "AKTÜRK", "SENA KELLECİ", "MAYIS"],
+    "C3": ["İLKE", "GÖZDE GÜNDÜZ", "SEDA BAŞDİL", "MEHMET KAYA", "AKTÜRK", "SENA KELLECİ", "YEŞİLKÖY", "DEDA" ,],
 
     "D1": ["BAYRAMOĞLU", "LİMONCU", "ÖZDERMAN", "ÇAKMAKLIOĞLU", "IŞIL", "ADALI", "EGE", "BAYRAMYERİ"],
     "D2": ["DEMİRAY", "EFE", "BURCU",  "SAĞLIK", "IŞIMLIK", "MERKEZEFENDİ", "SİNEM", "ÖZGÜR"],
